@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StormClaim Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0B1220; color: #E5E9F0; margin: 0; padding: 0; line-height: 1.6; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+  h1 { font-size: 26px; }
+  h2 { font-size: 18px; margin-top: 32px; color: #F5F7FA; }
+  h3 { font-size: 15px; color: #A9B1C6; }
+  p, li { color: #C4CAD9; font-size: 14px; }
+  .meta { color: #8B93A7; font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13px; }
+  th, td { border: 1px solid #263353; padding: 8px; text-align: left; color: #C4CAD9; }
+  th { color: #E5E9F0; }
+  .placeholder { background: #3A2416; color: #F5C97A; padding: 2px 6px; border-radius: 4px; font-weight: 600; }
+  a { color: #2563EB; }
+  footer { margin-top: 40px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>StormClaim Privacy Policy</h1>
+<p class="meta">Effective date: July 10, 2026 &middot; Last updated: July 10, 2026</p>
+
+<p><span class="placeholder">[COMPANY LEGAL NAME - REPLACE BEFORE RELYING ON THIS PAGE]</span> ("StormClaim," "we," "us," or "our") operates the StormClaim mobile application (the "App"). This policy explains what information we collect, how we use it, and who we share it with.</p>
+
+<h2>1. Information We Collect</h2>
+<h3>Account information</h3>
+<p>When you create an account, we collect your name, email address, company name, and password (handled by Firebase Authentication - we never see or store your raw password).</p>
+<h3>Location data</h3>
+<p>With your permission, the App uses your device's location (via Core Location, "when in use" only) to find storms near you and estimate damage risk to nearby properties. Location is sent to OpenWeatherMap and the National Weather Service to retrieve current and forecasted weather conditions and alerts. We do not track your location in the background or when the App is closed.</p>
+<h3>Photos and camera access</h3>
+<p>With your permission, the App accesses your camera and photo library so you can attach damage photos to insurance claims. Photos you attach to a claim are uploaded to our Firebase Storage backend and, when you run AI damage analysis, sent to Anthropic's Claude API for automated assessment.</p>
+<h3>Claim and property data</h3>
+<p>Information you enter to create a claim - property address, loss date, damage description, policy number, insurance carrier, and adjuster/homeowner contact details you provide - is stored in our database (Firebase Firestore) associated with your account and company.</p>
+<h3>Team and company data</h3>
+<p>If you create or join a company within the App, we store your company name, team member list, roles, invite records, and any comments or activity you post on shared claims. This information is visible to other members of your company.</p>
+<h3>Usage and diagnostic data</h3>
+<p>We use Firebase Analytics and Firebase Crashlytics to understand how the App is used and to diagnose crashes. This includes device type, OS version, app version, general usage events, and crash logs. We do not use this data to build advertising profiles.</p>
+
+<h2>2. How We Use Information</h2>
+<ul>
+<li>To provide core App functionality: storm tracking, claim creation, AI damage analysis, estimate building, and claim filing.</li>
+<li>To operate team collaboration features within your company.</li>
+<li>To generate PDF claim reports that you choose to send to insurance carriers, adjusters, or homeowners.</li>
+<li>To maintain and improve the App, including diagnosing crashes and understanding feature usage.</li>
+<li>To communicate with you about your account (e.g., team invites).</li>
+</ul>
+
+<h2>3. Third-Party Services</h2>
+<p>We share the minimum data necessary with the following third parties to provide App functionality:</p>
+<table>
+<tr><th>Service</th><th>Data shared</th><th>Purpose</th></tr>
+<tr><td>Google Firebase</td><td>Account info, claim data, photos, usage/crash data</td><td>Core backend infrastructure</td></tr>
+<tr><td>Anthropic (Claude API)</td><td>Claim photos submitted for AI analysis</td><td>Automated damage assessment</td></tr>
+<tr><td>OpenWeatherMap / National Weather Service</td><td>Location coordinates</td><td>Weather/storm data and alerts</td></tr>
+<tr><td>Insurance carriers, adjusters, homeowners</td><td>Claim PDF and information you choose to include</td><td>Only when you explicitly send or share a claim report</td></tr>
+</table>
+<p>We do not sell your personal information.</p>
+
+<h2>4. Data Retention</h2>
+<p>We retain claim data for as long as your account is active, plus <span class="placeholder">[retention period - e.g. 7 years]</span>. You may request deletion of your account and associated data by contacting us.</p>
+
+<h2>5. Your Rights</h2>
+<p>Depending on your location, you may have the right to access, correct, export, or delete your personal information. Contact us using the information below to exercise these rights.</p>
+
+<h2>6. Children's Privacy</h2>
+<p>The App is intended for professional contractors and is not directed at children under 13. We do not knowingly collect information from children.</p>
+
+<h2>7. Security</h2>
+<p>We use industry-standard practices (Firebase Authentication, encrypted transport, scoped Firestore/Storage security rules) to protect your information. No system is 100% secure, and we cannot guarantee absolute security.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>We may update this policy from time to time. We will update the "Last updated" date above when we do.</p>
+
+<h2>9. Contact Us</h2>
+<p>Email: <a href="mailto:stormclaimsupport@gmail.com">stormclaimsupport@gmail.com</a><br>
+Mailing address: <span class="placeholder">[FILL IN if required in your jurisdiction]</span></p>
+
+<footer><a href="index.html">&larr; Back to Support</a></footer>
+</div>
+</body>
+</html>
